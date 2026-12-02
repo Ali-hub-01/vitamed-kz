@@ -760,3 +760,14 @@ section{position:relative}
 .checklist.in li:nth-child(3) .chk svg path{transition-delay:.7s}
 .checklist.in li:nth-child(4) .chk svg path{transition-delay:.95s}
 .checklist.in li:nth-child(5) .chk svg path{transition-delay:1.2s}
+
+/* ===== О нас ===== */
+.about{display:grid;gap:8px}
+.about .sec-head{margin-bottom:0}
+.about-body p{color:var(--muted);font-size:1.05rem;line-height:1.7;margin:0 0 16px;max-width:660px}
+.about-body .about-lead{color:var(--ink);font-size:1.22rem;font-weight:700;line-height:1.5}
+.about-body .about-note{margin:24px 0 0;padding:18px 20px;background:var(--blue-10);border-radius:16px;border-left:3px solid var(--blue);font-size:.96rem}
+@media(min-width:1000px){.about{grid-template-columns:5fr 7fr;gap:64px;align-items:start}}
+.nav a,.nav button.drop{white-space:nowrap}
+.nav a,.nav button.drop{padding:10px 10px;font-size:.93rem}.nav{gap:2px}.nav svg,.hdr-phone svg{flex:none}
+.hdr-cta,.hdr-phone{flex:none}@media(max-width:1199px){.nav a,.nav button.drop{padding:10px 7px;font-size:.9rem}.nav{gap:0}}
